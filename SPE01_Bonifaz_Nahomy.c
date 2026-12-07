@@ -10,5 +10,15 @@ void mi_manejador(int s) {
 }
 
 int main(int argc, char *argv[]){
+if(argc !=2) {
+printf("Uso: %s <segundos>.\n", argv[0]);
+return 1;
+}
+tiempo = atoi(argv[1]);
+if (tiempo <= 0) {
+printf("El tiempo debe ser un entero positivo.\n");
+return 1;
+}
+
 return 0;
 }
