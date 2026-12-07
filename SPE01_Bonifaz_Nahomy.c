@@ -7,6 +7,14 @@
 
 volatile sig_atomic_t tiempo = 0;
 void mi_manejador(int s) {
+if (tiempo > 0) {
+printf("Faltan %d segundos...\n", tiempo);
+tiempo--;
+alarm(1);
+}else{
+printf("Boom\n");
+exit(0);
+}
 }
 
 int main(int argc, char *argv[]){
