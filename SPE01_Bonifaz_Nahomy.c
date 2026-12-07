@@ -19,6 +19,11 @@ if (tiempo <= 0) {
 printf("El tiempo debe ser un entero positivo.\n");
 return 1;
 }
+signal(SIGALRM, mi_manejador);
+alarm(1);
 
+while (1) {
+pause();
+}
 return 0;
 }
