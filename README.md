@@ -9,3 +9,4 @@ Si se elimina esa línea, el temporizador ya no volverá a activarse después de
 4. Porque esta variable puede cambiar cuando se recibe una señal, incluso si el programa está esperando. Al utilizar volatile sig_atomic_t, se evita que el programa trabaje con un valor antiguo de la variable y se permite que el cambio realizado por la función manejadora se tome en cuenta correctamente.
 4. ¿Qué diferencia fundamental existe entre usar sleep() y usar alarm() + pause()?
 La diferencia es que sleep() hace que el programa espere durante una cantidad de segundos y después continúe ejecutándose. En cambio, alarm() + pause() permite que el programa espere hasta recibir una señal. En esta práctica se utiliza una alarma para avisar cada segundo y así poder realizar la cuenta regresiva.
+Conclusión personal
